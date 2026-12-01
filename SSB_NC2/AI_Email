@@ -1,3 +1,8 @@
+I ran three different scripts and observed the same results across all of them. I have shared the scripts along with the generated reports for your reference.
+
+Could you please run the same scripts on your end and let me know if you see the same results?
+
+
 USE [YourDatabaseName];
 GO
 
