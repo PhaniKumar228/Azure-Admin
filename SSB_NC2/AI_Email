@@ -1,3 +1,65 @@
-This was covered during the initial call, and the SOP was shared at that time.
+USE [YourDatabaseName];
+GO
 
-I am back today and will review this and get back to you by EOD today with an update.
+SELECT
+    DB_NAME() AS DatabaseName,
+    SUM(CASE WHEN type = 'U'  THEN 1 ELSE 0 END) AS UserTables,
+    SUM(CASE WHEN type = 'V'  THEN 1 ELSE 0 END) AS Views,
+    SUM(CASE WHEN type = 'P'  THEN 1 ELSE 0 END) AS StoredProcedures,
+    SUM(CASE WHEN type = 'FN' THEN 1 ELSE 0 END) AS ScalarFunctions,
+    SUM(CASE WHEN type = 'IF' THEN 1 ELSE 0 END) AS InlineTVF,
+    SUM(CASE WHEN type = 'TF' THEN 1 ELSE 0 END) AS TableValuedFunctions,
+    SUM(CASE WHEN type = 'TR' THEN 1 ELSE 0 END) AS Triggers,
+    SUM(CASE WHEN type = 'PK' THEN 1 ELSE 0 END) AS PrimaryKeys,
+    SUM(CASE WHEN type = 'F'  THEN 1 ELSE 0 END) AS ForeignKeys,
+    SUM(CASE WHEN type = 'UQ' THEN 1 ELSE 0 END) AS UniqueConstraints,
+    SUM(CASE WHEN type = 'C'  THEN 1 ELSE 0 END) AS CheckConstraints,
+    SUM(CASE WHEN type = 'D'  THEN 1 ELSE 0 END) AS DefaultConstraints
+FROM sys.objects;
+
+USE [YourDatabaseName];
+GO
+
+SELECT
+    o.type AS [Type],
+    o.type_desc AS [Object Type],
+    COUNT(*) AS [Object Count]
+FROM sys.objects o
+GROUP BY
+    o.type,
+    o.type_desc
+ORDER BY
+    o.type;
+
+USE [YourDatabaseName];
+GO
+
+SELECT
+    ObjectType = o.type,
+    ObjectTypeDesc = o.type_desc,
+    ObjectCount = COUNT(*)
+FROM sys.objects o
+WHERE o.type IN
+(
+    'D',   -- DEFAULT_CONSTRAINT
+    'IF',  -- SQL_INLINE_TABLE_VALUED_FUNCTION
+    'IT',  -- INTERNAL_TABLE
+    'PK',  -- PRIMARY_KEY_CONSTRAINT
+    'UQ',  -- UNIQUE_CONSTRAINT
+    'C',   -- CHECK_CONSTRAINT
+    'TR',  -- SQL_TRIGGER
+    'TF',  -- SQL_TABLE_VALUED_FUNCTION
+    'V',   -- VIEW
+    'F',   -- FOREIGN_KEY_CONSTRAINT
+    'SQ',  -- SERVICE_QUEUE
+    'U',   -- USER_TABLE
+    'TT',  -- TABLE_TYPE
+    'FN',  -- SQL_SCALAR_FUNCTION
+    'P',   -- SQL_STORED_PROCEDURE
+    'S'    -- SYSTEM_TABLE
+)
+GROUP BY
+    o.type,
+    o.type_desc
+ORDER BY
+    o.type;
