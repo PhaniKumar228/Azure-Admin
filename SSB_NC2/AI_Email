@@ -4,6 +4,7 @@ Could you please review the report I shared and use the same for validation? I d
 
 Please let me know if you find any specific objects that appear to be missing, and we can investigate further.
 
+Issues have been fixed after adjusting the rules in CAPAM from DMS to DMS TOP1. Thanks to Kiran for the quick help and support. 👍
 
 USE [YourDatabaseName];
 GO
