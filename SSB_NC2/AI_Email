@@ -1,6 +1,8 @@
-I ran three different scripts and observed the same results across all of them. I have shared the scripts along with the generated reports for your reference.
+We are using our own IDs with sysadmin privileges on the servers. I believe you may be using an ID without the required privileges, which could be the reason for the differences you are seeing in the report.
 
-Could you please run the same scripts on your end and let me know if you see the same results?
+Could you please review the report I shared and use the same for validation? I do not see any discrepancies in the database objects. We performed a full backup and restore, which recreates all database objects by default.
+
+Please let me know if you find any specific objects that appear to be missing, and we can investigate further.
 
 
 USE [YourDatabaseName];
