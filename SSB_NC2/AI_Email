@@ -1,10 +1,18 @@
-We are using our own IDs with sysadmin privileges on the servers. I believe you may be using an ID without the required privileges, which could be the reason for the differences you are seeing in the report.
+I am sharing the details below from the MSSQL DBA side:
 
-Could you please review the report I shared and use the same for validation? I do not see any discrepancies in the database objects. We performed a full backup and restore, which recreates all database objects by default.
+SQL Server Connectivity
 
-Please let me know if you find any specific objects that appear to be missing, and we can investigate further.
+SQL Server connectivity using Employee ID (E/V/L ID) has been verified and is working as expected.
+The same process can be used for Application IDs (App IDs) to connect to SQL Server.
 
-Issues have been fixed after adjusting the rules in CAPAM from DMS to DMS TOP1. Thanks to Kiran for the quick help and support. 👍
+Permissions for 'eprrr' Account
+
+The permissions assigned to the 'eprrr' account on the new DEV/UAT environments are attached in the screenshot for reference.
+
+Note:
+
+For any further SQL Server connectivity issues, we will need to engage the CAPAM team for investigation.
+Before reaching out to the CAPAM team, please verify connectivity using both E/V/L IDs and App IDs and confirm whether the issue persists.
 
 USE [YourDatabaseName];
 GO
