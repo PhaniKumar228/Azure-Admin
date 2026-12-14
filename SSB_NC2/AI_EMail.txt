@@ -1,0 +1,2 @@
+My primary expertise is in MS SQL Server, with limited exposure to Sybase and Oracle. This task appears to involve advanced High Availability (HA) concepts that require deeper technical understanding.
+I can start gathering the requested information, but it may take additional time. To proceed effectively, I would need complete server details, the purpose and scope of the task, a clear list of required information, and any available technical documentation or guidance.
