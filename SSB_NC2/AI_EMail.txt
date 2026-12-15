@@ -1,20 +1,3 @@
-Short Description
+The previous vulnerability request was to apply SQL Server patches, while the latest request is for SSMS 22.
 
-Confirm Sybase-to-Oracle Exadata Replication Configuration for CAPRI_PROD and RIK.PRD
-
-Description
-
-Request the Sybase and Oracle database teams to review and confirm the replication configuration between the following databases:
-
-Source Database: Sybase – CAPRI_PROD
-Target Database: Oracle – RIK.PRD
-
-Details Required:
-
-Replication mechanism and tools used.
-Connection protocol between Sybase and Oracle Exadata.
-Authentication method used for replication.
-Replication architecture and data flow.
-Any additional configuration details relevant to the replication setup.
-
-Purpose: Collect and document the confirmed replication configuration for architecture documentation.
+Could you please confirm whether these changes are required across all environments, including PROD and DEV?
