@@ -1,2 +1,20 @@
-My primary expertise is in MS SQL Server, with limited exposure to Sybase and Oracle. This task appears to involve advanced High Availability (HA) concepts that require deeper technical understanding.
-I can start gathering the requested information, but it may take additional time. To proceed effectively, I would need complete server details, the purpose and scope of the task, a clear list of required information, and any available technical documentation or guidance.
+Short Description
+
+Confirm Sybase-to-Oracle Exadata Replication Configuration for CAPRI_PROD and RIK.PRD
+
+Description
+
+Request the Sybase and Oracle database teams to review and confirm the replication configuration between the following databases:
+
+Source Database: Sybase – CAPRI_PROD
+Target Database: Oracle – RIK.PRD
+
+Details Required:
+
+Replication mechanism and tools used.
+Connection protocol between Sybase and Oracle Exadata.
+Authentication method used for replication.
+Replication architecture and data flow.
+Any additional configuration details relevant to the replication setup.
+
+Purpose: Collect and document the confirmed replication configuration for architecture documentation.
